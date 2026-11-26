@@ -207,7 +207,7 @@ I included the product category alongside each product type in the chart to make
 ### What do I Think This Means
 In Q1.1, when we looked at sales revenue by product category, Coffee generated $£269{,}952.45$ and Tea generated $£196{,}405.95$.
 
-$$ 
+```math
 \begin{aligned}
 \text{Combined revenue} &=
 \underbrace{£91{,}406.20}_{\text{Barista Espresso}}
@@ -220,11 +220,11 @@ $$
 \frac{161{,}440.80}{269{,}952.45}
 \times 100 \approx 59.80\%
 \end{aligned}
-$$
+```
 
 So, two of the top five product types accounted for 59.80% of the total category sales revenue in Coffee.
 
-$$
+```math
 \begin{aligned}
 \text{Combined revenue} &=
 \underbrace{£77{,}081.95}_{\text{Brewed Chai tea}}
@@ -236,13 +236,12 @@ $$
 \frac{125{,}013.95}{196{,}405.95}
 \times 100 \approx 63.65\%
 \end{aligned}
-$$
-
+```
 For Tea, this was even more noticeable, with two product types accounting for 63.65% of its total category revenue.
 
 Drinking Chocolate ranked fourth in category revenue, but Hot chocolate ranked third in revenue across all product types. It performs well on its own, alongside the leading product types from Coffee and Tea.
 
-As we saw in Q1.1, Flavours ($£8{,}408.80$) and Packaged Chocolate ($£4{,}407.64$) generated the lowest category revenues. However, Organic Chocolate accounts for around $38.11\%$ of Packaged Chocolate's revenue, while Sugar free syrup accounts for $27.64\%$ of Flavours' revenue.
+As we saw in Q1.1, Flavours ($£8{,}408.80$) and Packaged Chocolate ($£4{,}407.64$) generated the lowest category revenues. However, Organic Chocolate accounts for around **38.11%** of Packaged Chocolate's revenue, while Sugar free syrup accounts for **27.64%** of Flavours' revenue.
 
 Although these product types generate relatively low revenue compared with others, they still contribute a noticeable amount to their own categories.
 
