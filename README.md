@@ -18,12 +18,6 @@ The final goal is to develop an interactive dashboard and present key findings t
 | Sales Trends | Which days generate the highest and lowest sales revenue, and are there recurring patterns in daily sales? |
 | Store Performance | How does sales performance vary between stores and geographical locations? |
 
-### Future Extensions
-
-| Analysis Area | Business Question | 
-| --- | --- |
-| Operating Costs | How do monthly operating costs compare with sales revenue, and how does the relationship change throughout the year? |
-| Staffing Efficiency | How many hours are worked by staff relative to sales revenue, and how does this vary across stores and time periods? |
 
 ## Dataset
 ```mermaid

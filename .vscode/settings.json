@@ -1,0 +1,13 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Retail Sales",
+            "database": "${workspaceFolder:retail-sales-analysis}/data/retail_sales.db"
+        }
+    ],
+    "cSpell.words": [
+        "profromance"
+    ]
+}

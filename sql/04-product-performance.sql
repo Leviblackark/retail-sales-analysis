@@ -5,6 +5,11 @@
 -- and how does their performance change during the reporting period?
 -- ===========================================================
 
+-- OVERVIEW
+SELECT * 
+FROM transactions
+LIMIT 5;
+
 -- -----------------------------------------------------------
 -- Q1.1 - Which product categories generate the most and 
 --        least sales revenue across the whole business?
@@ -84,4 +89,18 @@ GROUP BY product_category
 ORDER BY average_revenue_per_unit_sold DESC;
 
 
+-- Q1.4 Performance by Product Type
+-- Which product types generate the highest and lowest sales revenue?
+
+SELECT
+    product_category,
+    product_type,
+    SUM(transaction_qty) AS total_units_sold,
+    ROUND(SUM(transaction_qty * unit_price),2) AS product_type_sales_revenue
+FROM transactions
+GROUP BY
+    product_category,
+    product_type
+ORDER BY
+    product_type_sales_revenue DESC;
 
